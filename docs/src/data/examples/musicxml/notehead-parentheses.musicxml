@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN"
-                                "http://www.musicxml.org/dtds/partwise.dtd">
-<score-partwise version="4.0">
+<score-partwise version="4.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="http://www.musicxml.org/xsd/musicxml.xsd">
   <part-list>
     <score-part id="P1">
       <part-name></part-name>
@@ -45,7 +45,7 @@
         <voice>1</voice>
         <type>quarter</type>
         <dot/>
-        <notehead parentheses="yes">x</notehead>
+        <notehead bracket="yes">x</notehead>
       </note>
       <note>
         <pitch>

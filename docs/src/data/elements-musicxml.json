@@ -3031,6 +3031,12 @@
          },
          {
             "required": false,
+            "name": "bracket",
+            "documentation": "If yes, the notehead is bracketed. It is no if not specified. The bracket here encloses the notehead including any accidentals and\/or augmentation dots displayed for the note. Parentheses or brackets that apply to the accidental alone are specified with the parentheses and bracket attributes of the <accidental> element.",
+            "type": "yes-no"
+         },
+         {
+            "required": false,
             "name": "font-family",
             "documentation": "A comma-separated list of font names.",
             "type": "font-family"

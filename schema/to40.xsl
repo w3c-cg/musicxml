@@ -60,6 +60,9 @@
   <xsl:template
     match="bar-style/@default-y | bar-style/@length"/>
 
+  <xsl:template
+    match="notehead/@bracket"/>
+
   <!-- Remove new values. -->
   <xsl:template
     match="beater[. = 'soft xylophone beaters' or
