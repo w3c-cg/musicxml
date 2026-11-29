@@ -23,20 +23,19 @@ bracketify =
         (propertyTweak '(Parentheses stencils) bracket-stencils
           (propertyTweak 'parenthesized #t maybe-with-id))))))
 
-\layout {
-  \context {
-    \Staff
-    printKeyCancellation = ##f
-  }
-  \context {
-    \Score
-    autoBeaming = ##f
-  }
-}
+
 PartPOneVoiceOne = \relative ais' {
-  \clef "treble" \time 6/4 \key c \major \parenthesize ais4 \tweak style #'cross
-  \bracketify a4. <a \parenthesize c e>4 <\parenthesize a \parenthesize c
-    \parenthesize e>4 \parenthesize r4 \parenthesize e8\rest \bar "|."
+  \clef "treble"
+  \time 6/4
+  \key c \major
+
+  \parenthesize ais4
+  \tweak style #'cross \bracketify a4.
+  <a \parenthesize c e>4
+  <\parenthesize a \parenthesize c \parenthesize e>4
+  \tweak Parentheses.font-size 2.5 \parenthesize r4
+  \tweak Parentheses.font-size -1 \parenthesize e8\rest
+  \bar "|."
 }
 
 
@@ -45,9 +44,6 @@ PartPOneVoiceOne = \relative ais' {
   <<
     \new Staff = "P1" <<
       \context Staff <<
-        \override Staff.BarLine.allow-span-bar = ##f
-        \mergeDifferentlyDottedOn
-        \mergeDifferentlyHeadedOn
         \context Voice = "PartPOneVoiceOne" {
           \PartPOneVoiceOne
         }
@@ -58,4 +54,3 @@ PartPOneVoiceOne = \relative ais' {
   % To create MIDI output, uncomment the following line:
   % \midi { \tempo 4 = 100 }
 }
-
