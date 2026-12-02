@@ -47,5 +47,12 @@
   },
   "bar-style-appearance.musicxml": {
     "to40.xsl": "pass"
+  },
+  "notehead-parentheses.musicxml": {
+    "note-attributes.sch": "pass",
+    "to40.xsl": "pass"
+  },
+  "22d-Parenthesized-Noteheads.musicxml": {
+    "note-attributes.sch": "fail"
   }
 }
