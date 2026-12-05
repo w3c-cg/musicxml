@@ -64,7 +64,7 @@ const title = `Cardinality: ${tooltip}`;
       ) : (
         <span>{cardinality}</span>
         <ul>
-          {content.value.map(child => <li><Astro.self schema={schema} content={child} parent={content} /></li>)}
+          {content.value.sort((a,b) => typeof a.value === "string" ? typeof b.value === "string" ? a.value.localeCompare(b.value, "en", { sensitivity: "base" }) : -1 : 1).map(child => <li><Astro.self schema={schema} content={child} parent={content} /></li>)}
         </ul>
       )
     )

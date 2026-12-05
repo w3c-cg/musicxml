@@ -8,8 +8,8 @@ export const siteInfo: SiteInfo = {
 	isDraft: true,
   isDev: import.meta.env.MODE === 'development' || !import.meta.env.SITE.includes('musicxml.formats.music'),
   sites: {
-    draft: 'musicxml.formats.music',
-    stable: 'www.w3.org/2021/06'
+    draft: 'https://musicxml.formats.music',
+    stable: 'https://www.w3.org/2021/06'
   },
 
   // FIXME!! The following are copies of entries in astro.config.mjs
