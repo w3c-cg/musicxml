@@ -11,7 +11,7 @@ if (siteInfo.redirects) {
 	}
 }
 
-const stable = (redirect ?? Astro.url.pathname).replace(import.meta.env.BASE_URL, 'musicxml40');
+const stable = (redirect ?? Astro.url.pathname).replace(import.meta.env.BASE_URL, 'musicxml40/');
 const linkOutTxt = siteInfo.isDev ? 'draft' : 'stable';
 const linkOutHref = siteInfo.isDev ? `${siteInfo.sites.draft}${Astro.url.pathname}` : `${siteInfo.sites.stable}/${stable}`;
 const linkOutTarget = siteInfo.isDev ? 'w3c-cg.github.io' : 'w3c.org';
