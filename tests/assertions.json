@@ -54,5 +54,8 @@
   },
   "22d-Parenthesized-Noteheads.musicxml": {
     "note-attributes.sch": "fail"
+  },
+  "note-attributes.invalid.musicxml": {
+    "note-attributes.sch": "fail"
   }
 }
