@@ -17,7 +17,7 @@
   <!-- Check that rests don't have tie declarations. -->
   <sch:pattern id="rest-tie">
     <sch:rule context="note[rest]">
-      <sch:assert test="not(notations/tied)">
+      <sch:assert test="not(notations/tied | tie)">
         rest notes should not declare a tie.
       </sch:assert>
     </sch:rule>
