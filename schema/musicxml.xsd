@@ -3937,12 +3937,9 @@ Other attributes such as print-dot, print-leger, print-lyric, can be used to ove
 	</xs:attributeGroup>
 
 	<xs:attributeGroup name="print-spacing">
-		<xs:annotation>
-			<xs:documentation>The print-spacing attribute controls whether or not spacing is left for an invisible note or object. It is used only if no note, dot, or lyric is being printed. The value is yes (leave spacing) by default.</xs:documentation>
-		</xs:annotation>
 		<xs:attribute name="print-spacing" type="yes-no">
 			<xs:annotation>
-				<xs:documentation>Controls whether or not spacing is left for an invisible note or object. It is used only if no note, dot, or lyric is being printed. The value is yes (leave spacing) if not specified.</xs:documentation>
+				<xs:documentation>Controls whether or not spacing is left for an invisible note or object. It is used only if no note, dot, leger line or lyric is being printed - it is ignored otherwise. The value is yes (leave spacing) if not specified.</xs:documentation>
 			</xs:annotation>
 		</xs:attribute>
 	</xs:attributeGroup>
