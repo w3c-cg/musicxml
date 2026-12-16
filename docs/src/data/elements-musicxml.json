@@ -11483,7 +11483,7 @@
          {
             "required": false,
             "name": "print-spacing",
-            "documentation": "Controls whether or not spacing is left for an invisible note or object. It is ignored if any of the other print-* attributes have the value yes. Its own value is yes (leave spacing) if not specified.",
+            "documentation": "Controls whether or not spacing is left for an invisible note or object. It is used only if no note, dot, leger or lyric is being printed - it is ignored otherwise. The value is yes (leave spacing) if not specified.",
             "type": "yes-no"
          }
       ],
@@ -14369,7 +14369,7 @@
          {
             "required": false,
             "name": "print-spacing",
-            "documentation": "Controls whether or not spacing is left for an invisible note or object. It is ignored if any of the other print-* attributes have the value yes. Its own value is yes (leave spacing) if not specified.",
+            "documentation": "Controls whether or not spacing is left for an invisible note or object. It is used only if no note, dot, leger or lyric is being printed - it is ignored otherwise. The value is yes (leave spacing) if not specified.",
             "type": "yes-no"
          },
          {
@@ -19698,7 +19698,7 @@
          {
             "required": false,
             "name": "print-spacing",
-            "documentation": "Controls whether or not spacing is left for an invisible note or object. It is ignored if any of the other print-* attributes have the value yes. Its own value is yes (leave spacing) if not specified.",
+            "documentation": "Controls whether or not spacing is left for an invisible note or object. It is used only if no note, dot, leger or lyric is being printed - it is ignored otherwise. The value is yes (leave spacing) if not specified.",
             "type": "yes-no"
          },
          {
