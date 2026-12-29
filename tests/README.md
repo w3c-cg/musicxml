@@ -28,22 +28,22 @@ To determine which test files are expected to skip / pass / fail against a given
 
 ```json
 {
-  "41g-PartNoId.xml": {
+  "files/musicxml-test-suite/xmlFiles/41g-PartNoId.xml": {
     "musicxml.xsd": "fail"
   },
-  "74a-FiguredBass.xml": {
+  "files/musicxml-test-suite/xmlFiles/74a-FiguredBass.xml": {
     "musicxml.xsd": "fail"
   },
-  "99d-AccordionInvalid.xml": {
+  "files/musicxml-test-suite/xmlFiles/99d-AccordionInvalid.xml": {
     "musicxml.xsd": "fail"
   },
-  "repeats-jumps-invalid.musicxml": {
+  "files/repeats-jumps-invalid.musicxml": {
     "repeats-jumps.sch": "pass"
   },
-  "repeats-jumps-invalid.musicxml": {
+  "files/repeats-jumps-invalid.musicxml": {
     "repeats-jumps.sch": "fail"
   },
-  "harmonic-element.musicxml": {
+  "files/examples/musicxml/harmonic-element.musicxml": {
     "to40.xsl": "pass"
   }
 }

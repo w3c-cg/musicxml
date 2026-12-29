@@ -1,61 +1,61 @@
 {
-  "41g-PartNoId.invalid.musicxml": {
+  "files/musicxml-test-suite/xmlFiles/41g-PartNoId.invalid.musicxml": {
     "musicxml.xsd": "fail"
   },
-  "74b-FiguredBass.invalid.musicxml": {
+  "files/musicxml-test-suite/xmlFiles/74b-FiguredBass.invalid.musicxml": {
     "musicxml.xsd": "fail"
   },
-  "75b-Accordion.invalid.musicxml": {
+  "files/musicxml-test-suite/xmlFiles/75b-Accordion.invalid.musicxml": {
     "musicxml.xsd": "fail"
   },
-  "repeats-jumps.musicxml": {
+  "files/repeats-jumps.musicxml": {
     "repeats-jumps.sch": "pass"
   },
-  "repeats-jumps.invalid.musicxml": {
+  "files/repeats-jumps.invalid.musicxml": {
     "repeats-jumps.sch": "fail"
   },
-  "parts-groups.musicxml": {
+  "files/parts-groups.musicxml": {
     "parts-groups.sch": "pass",
     "to40.xsl": "pass"
   },
-  "parts-groups.invalid.musicxml": {
+  "files/parts-groups.invalid.musicxml": {
     "parts-groups.sch": "fail"
   },
-  "beams-ties.musicxml": {
+  "files/beams-ties.musicxml": {
     "beams-ties.sch": "pass"
   },
-  "beams-ties.invalid.musicxml": {
+  "files/beams-ties.invalid.musicxml": {
     "beams-ties.sch": "fail"
   },
-  "harmonic-element.musicxml": {
+  "files/examples/musicxml/harmonic-element.musicxml": {
     "to40.xsl": "pass"
   },
-  "barline-multiple-coda.musicxml": {
+  "files/examples/musicxml/barline-multiple-coda.musicxml": {
     "to40.xsl": "pass"
   },
-  "accidentals.musicxml": {
+  "files/accidentals.musicxml": {
     "to40.xsl": "pass"
   },
-  "voice-direction-element.musicxml": {
+  "files/examples/musicxml/voice-direction-element.musicxml": {
     "to40.xsl": "pass"
   },
-  "01a-Pitches-Pitches.musicxml": {
+  "files/musicxml-test-suite/xmlFiles/01a-Pitches-Pitches.musicxml": {
     "note-measure-durations.sch": "pass"
   },
-  "note-measure-durations.invalid.musicxml": {
+  "files/note-measure-durations.invalid.musicxml": {
     "note-measure-durations.sch": "fail"
   },
-  "bar-style-appearance.musicxml": {
+  "files/examples/musicxml/bar-style-appearance.musicxml": {
     "to40.xsl": "pass"
   },
-  "notehead-parentheses.musicxml": {
+  "files/examples/musicxml/notehead-parentheses.musicxml": {
     "note-attributes.sch": "pass",
     "to40.xsl": "pass"
   },
-  "22d-Parenthesized-Noteheads.musicxml": {
+  "files/musicxml-test-suite/xmlFiles/22d-Parenthesized-Noteheads.musicxml": {
     "note-attributes.sch": "fail"
   },
-  "note-attributes.invalid.musicxml": {
+  "files/note-attributes.invalid.musicxml": {
     "note-attributes.sch": "fail"
   }
 }
