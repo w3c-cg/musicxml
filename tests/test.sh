@@ -49,7 +49,7 @@ get_assertion() {
 
 # Get Schematron validations for given test
 get_validations() {
-  jq -r --arg test "$1" '(.[$test] // {}) | keys[] | select(endswith(".sch"))' "$ASSERTIONS_FILE"
+    jq -r --arg test "$1" '(.[$test] // {}) | keys[] | select(endswith(".sch"))' "$ASSERTIONS_FILE"
 }
 
 # ============================================================================
@@ -74,7 +74,7 @@ test_002_syntax() {
     do
         local basename=$(basename "$file")
         if [[ -n "$TEST_FILE" && ! "$basename" =~ "$TEST_FILE" ]]; then continue; fi
-        local assert=$(get_assertion "$basename" "musicxml.xsd")
+        local assert=$(get_assertion "$file" "musicxml.xsd")
         if [[ $assert == "skip" ]]; then continue; fi
 
         XML_CATALOG_FILES=../schema/catalog.xml xmllint --schema ../schema/musicxml.xsd "$file" --noout
@@ -97,7 +97,7 @@ test_003_schematron() {
         local basename=$(basename "$file")
         if [[ -n "$TEST_FILE" && ! "$basename" =~ "$TEST_FILE" ]]; then continue; fi
         while IFS= read -r schema; do
-            local assert=$(get_assertion "$basename" "$schema")
+            local assert=$(get_assertion "$file" "$schema")
             if [[ $assert == "skip" ]]; then continue; fi
 
             ./schematron.py "validations/${schema/.sch/.xsl}" "$file"
@@ -108,7 +108,7 @@ test_003_schematron() {
             elif [[ $assert == "pass" && $status != 0 ]]; then
                 exit $status
             fi
-        done < <(get_validations "$basename")
+        done < <(get_validations "$file")
     done
 }
 
@@ -128,7 +128,7 @@ test_004_previous_version() {
     do
         local basename=$(basename "$file")
         if [[ -n "$TEST_FILE" && ! "$basename" =~ "$TEST_FILE" ]]; then continue; fi
-        local assert=$(get_assertion "$basename" "$PREVIOUS_VERSION_XSL")
+        local assert=$(get_assertion "$file" "$PREVIOUS_VERSION_XSL")
         if [[ $assert == "skip" ]]; then continue; fi
 
         local previous="$tempdir/$basename"

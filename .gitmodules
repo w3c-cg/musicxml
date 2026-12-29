@@ -1,3 +1,3 @@
-[submodule "tests/files/musicxml-tests"]
-	path = tests/files/musicxml-tests
-	url = git@github.com:w3c-cg/musicxmlTestSuite.git
+[submodule "tests/files/musicxml-test-suite"]
+	path = tests/files/musicxml-test-suite
+	url = git@github.com:w3c-cg/musicxml-test-suite.git
