@@ -4890,7 +4890,7 @@ The type attribute indicates whether the editorial information applies to the st
 			</xs:element>
 			<xs:element name="midi-unpitched" type="midi-128" minOccurs="0">
 				<xs:annotation>
-					<xs:documentation>For unpitched instruments, the &lt;midi-unpitched&gt; element specifies a MIDI 1.0 note number ranging from 1 to 128. It is usually used with MIDI banks for percussion. Note that MIDI 1.0 note numbers are generally specified from 0 to 127 rather than the 1 to 128 numbering used in this element.</xs:documentation>
+					<xs:documentation>For unpitched instruments, the &lt;midi-unpitched&gt; element specifies a MIDI 1.0 note number ranging from 1 to 128. It is usually used with MIDI banks for percussion. Note that MIDI 1.0 note numbers are generally specified from 0 to 127 rather than the 1 to 128 numbering used in this element. When an &lt;instrument-sound&gt; is also present, &lt;instrument-sound&gt; takes precedence for determining what the instrument is, for example when choosing an instrument definition or a sound from an application's own library. &lt;midi-unpitched&gt; takes precedence only for playback on the MIDI device the file was written for. If there is no &lt;instrument-sound&gt;, software may treat &lt;midi-unpitched&gt; as a General MIDI key, unless the file indicates another device.</xs:documentation>
 				</xs:annotation>
 			</xs:element>
 			<xs:element name="volume" type="percent" minOccurs="0">
@@ -10498,7 +10498,7 @@ The &lt;score-instrument&gt; element can also distinguish multiple instruments o
 		<xs:sequence>
 			<xs:element name="instrument-sound" type="xs:string" minOccurs="0">
 				<xs:annotation>
-					<xs:documentation>The &lt;instrument-sound&gt; element describes the default timbre of the score-instrument. This description is independent of a particular virtual or MIDI instrument specification and allows playback to be shared more easily between applications and libraries.</xs:documentation>
+					<xs:documentation>The &lt;instrument-sound&gt; element describes the default timbre of the score-instrument. This description is independent of a particular virtual or MIDI instrument specification and allows playback to be shared more easily between applications and libraries. When both an &lt;instrument-sound&gt; and a &lt;midi-unpitched&gt; (or &lt;midi-program&gt;) are present, &lt;instrument-sound&gt; takes precedence for determining what the instrument is, for example when choosing an instrument definition or a sound from an application's own library. &lt;midi-unpitched&gt; and &lt;midi-program&gt; take precedence only for playback on the MIDI device the file was written for. If there is no &lt;instrument-sound&gt;, software may treat &lt;midi-unpitched&gt; as a General MIDI key, unless the file indicates another device.</xs:documentation>
 				</xs:annotation>
 			</xs:element>
 			<xs:choice minOccurs="0">

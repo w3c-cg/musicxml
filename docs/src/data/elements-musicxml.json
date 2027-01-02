@@ -6311,7 +6311,7 @@
          "midi-instrument"
       ],
       "name": "midi-unpitched",
-      "documentation": "For unpitched instruments, the <midi-unpitched> element specifies a MIDI 1.0 note number ranging from 1 to 128. It is usually used with MIDI banks for percussion. Note that MIDI 1.0 note numbers are generally specified from 0 to 127 rather than the 1 to 128 numbering used in this element."
+      "documentation": "For unpitched instruments, the <midi-unpitched> element specifies a MIDI 1.0 note number ranging from 1 to 128. It is usually used with MIDI banks for percussion. Note that MIDI 1.0 note numbers are generally specified from 0 to 127 rather than the 1 to 128 numbering used in this element. When an <instrument-sound> is also present, <instrument-sound> takes precedence for determining what the instrument is, for example when choosing an instrument definition or a sound from an application's own library. <midi-unpitched> takes precedence only for playback on the MIDI device the file was written for. If there is no <instrument-sound>, software may treat <midi-unpitched> as a General MIDI key, unless the file indicates another device."
    },
    "pedal-step": {
       "children": {
@@ -7910,7 +7910,7 @@
          "score-instrument"
       ],
       "name": "instrument-sound",
-      "documentation": "The <instrument-sound> element describes the default timbre of the score-instrument. This description is independent of a particular virtual or MIDI instrument specification and allows playback to be shared more easily between applications and libraries."
+      "documentation": "The <instrument-sound> element describes the default timbre of the score-instrument. This description is independent of a particular virtual or MIDI instrument specification and allows playback to be shared more easily between applications and libraries. When both an <instrument-sound> and a <midi-unpitched> (or <midi-program>) are present, <instrument-sound> takes precedence for determining what the instrument is, for example when choosing an instrument definition or a sound from an application's own library. <midi-unpitched> and <midi-program> take precedence only for playback on the MIDI device the file was written for. If there is no <instrument-sound>, software may treat <midi-unpitched> as a General MIDI key, unless the file indicates another device."
    },
    "concert-score": {
       "children": null,

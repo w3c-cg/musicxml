@@ -1113,6 +1113,17 @@
 	and allows playback to be shared more easily between
 	applications and libraries.
 
+	When both an instrument-sound and a midi-unpitched (or
+	midi-program) are present, instrument-sound takes
+	precedence for determining what the instrument is, for
+	example when choosing an instrument definition or a sound
+	from an application's own library. midi-unpitched and
+	midi-program take precedence only for playback on the
+	MIDI device the file was written for. If there is no
+	instrument-sound, software may treat midi-unpitched as a
+	General MIDI key, unless the file indicates another
+	device.
+
 	The virtual-instrument element defines a specific virtual
 	instrument used for an instrument sound. The
 	virtual-library element indicates the virtual instrument
@@ -1187,6 +1198,15 @@
 	for percussion. Note that MIDI 1.0 note numbers are
 	generally specified from 0 to 127 rather than the 1 to 128
 	numbering used in this element.
+
+	When an instrument-sound is also present, instrument-sound
+	takes precedence for determining what the instrument is,
+	for example when choosing an instrument definition or a
+	sound from an application's own library. midi-unpitched
+	takes precedence only for playback on the MIDI device the
+	file was written for. If there is no instrument-sound,
+	software may treat midi-unpitched as a General MIDI key,
+	unless the file indicates another device.
 -->
 <!ELEMENT midi-unpitched (#PCDATA)>
 
